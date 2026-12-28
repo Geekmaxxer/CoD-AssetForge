@@ -1,0 +1,25 @@
+# CoD-AssetForge Synthetic Multi-Material Prop MTL
+
+newmtl atlas_mat_a
+Ka 0.100000 0.100000 0.100000
+Kd 1.000000 1.000000 1.000000
+Ks 0.250000 0.250000 0.250000
+Ns 64.000000
+d 1.000000
+map_Kd ../textures/atlas_mat_a.png
+
+newmtl atlas_mat_b
+Ka 0.100000 0.100000 0.100000
+Kd 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ns 128.000000
+d 1.000000
+map_Kd ../textures/atlas_mat_b.png
+
+newmtl atlas_mat_c
+Ka 0.100000 0.100000 0.100000
+Kd 1.000000 1.000000 1.000000
+Ks 0.350000 0.350000 0.350000
+Ns 96.000000
+d 1.000000
+map_Kd ../textures/atlas_mat_c.png

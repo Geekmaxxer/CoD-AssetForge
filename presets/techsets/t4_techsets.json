@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "game": "T4",
+  "oat_material_schema": "http://openassettools.dev/schema/material.v1.json",
+  "state_bits_entry_length": 59,
+  "supported_alpha_tests": ["disabled", "gt0", "lt128", "ge128"],
+  "presets": {
+    "phong": {
+      "description": "Standard World at War (T4) opaque Phong model surface (color + normal + specular+gloss).",
+      "techniqueSet": "mc_l_sm_r0c0n0s0",
+      "worldTechniqueSet": "l_sm_r0c0n0s0",
+      "cameraRegion": "lit",
+      "sortKey": 4,
+      "stateFlags": 121,
+      "surfaceTypeBits": 0,
+      "gameFlags": ["10", "CASTS_SHADOW"],
+      "textureAtlas": { "rows": 1, "columns": 1 },
+      "constants": [
+        { "name": "envMapParms", "literal": [1.0, 1.0, 1.0, 0.5] }
+      ],
+      "stateBits": [
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": false,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": true,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": false,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offsetShadowmap",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset2",
+          "polymodeLine": true,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        }
+      ],
+      "stateBitsEntry": [
+        0, 1, 2, 1, 1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, -1, -1,
+        -1, -1, -1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, -1, -1, 3, -1, -1
+      ],
+      "textures": [
+        {
+          "name": "specularMap",
+          "semantic": "specularMap",
+          "isMatureContent": false,
+          "image": "<specular_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        },
+        {
+          "name": "normalMap",
+          "semantic": "normalMap",
+          "isMatureContent": false,
+          "image": "<normal_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        },
+        {
+          "name": "colorMap",
+          "semantic": "colorMap",
+          "isMatureContent": false,
+          "image": "<color_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        }
+      ]
+    },
+    "alpha_cutout": {
+      "description": "T4 alpha-tested Phong cutout surface supporting T4 lt128 / ge128 alpha test semantics.",
+      "techniqueSet": "mc_l_sm_t0c0n0s0",
+      "worldTechniqueSet": "l_sm_t0c0n0s0",
+      "cameraRegion": "lit",
+      "sortKey": 4,
+      "stateFlags": 121,
+      "surfaceTypeBits": 0,
+      "gameFlags": ["10", "CASTS_SHADOW"],
+      "textureAtlas": { "rows": 1, "columns": 1 },
+      "constants": [
+        { "name": "envMapParms", "literal": [1.0, 1.0, 1.0, 0.5] }
+      ],
+      "stateBits": [
+        {
+          "alphaTest": "lt128",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": false,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "lt128",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": true,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "lt128",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": false,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offsetShadowmap",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset2",
+          "polymodeLine": true,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        }
+      ],
+      "stateBitsEntry": [
+        0, 1, 2, 1, 1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, -1, -1,
+        -1, -1, -1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, -1, -1, 3, -1, -1
+      ],
+      "textures": [
+        {
+          "name": "specularMap",
+          "semantic": "specularMap",
+          "isMatureContent": false,
+          "image": "<specular_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        },
+        {
+          "name": "normalMap",
+          "semantic": "normalMap",
+          "isMatureContent": false,
+          "image": "<normal_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        },
+        {
+          "name": "colorMap",
+          "semantic": "colorMap",
+          "isMatureContent": false,
+          "image": "<color_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        }
+      ]
+    },
+    "blend": {
+      "description": "T4 alpha-blended translucent surface (glass, scopes, soft decals).",
+      "techniqueSet": "mc_l_sm_b0c0n0s0",
+      "worldTechniqueSet": "l_sm_b0c0n0s0",
+      "cameraRegion": "decal",
+      "sortKey": 39,
+      "stateFlags": 17,
+      "surfaceTypeBits": 256,
+      "gameFlags": ["10"],
+      "textureAtlas": { "rows": 1, "columns": 1 },
+      "constants": [
+        { "name": "envMapParms", "literal": [1.0, 1.0, 1.0, 1.0] }
+      ],
+      "stateBits": [
+        {
+          "alphaTest": "gt0",
+          "blendOpAlpha": "add",
+          "blendOpRgb": "add",
+          "colorWriteAlpha": true,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "one",
+          "dstBlendRgb": "invsrcalpha",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "invdestalpha",
+          "srcBlendRgb": "srcalpha"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset2",
+          "polymodeLine": true,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        }
+      ],
+      "stateBitsEntry": [
+        -1, -1, -1, -1, 0, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1,
+        -1, -1, -1, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, 0, -1, -1, 1, -1, -1
+      ],
+      "textures": [
+        {
+          "name": "specularMap",
+          "semantic": "specularMap",
+          "isMatureContent": false,
+          "image": "<specular_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        },
+        {
+          "name": "normalMap",
+          "semantic": "normalMap",
+          "isMatureContent": false,
+          "image": "<normal_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        },
+        {
+          "name": "colorMap",
+          "semantic": "colorMap",
+          "isMatureContent": false,
+          "image": "<color_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        }
+      ]
+    },
+    "unlit": {
+      "description": "T4 unlit opaque emissive / HUD / reticle replace surface.",
+      "techniqueSet": "mc_unlit_replace",
+      "worldTechniqueSet": "unlit_replace",
+      "cameraRegion": "lit",
+      "sortKey": 4,
+      "stateFlags": 57,
+      "surfaceTypeBits": 0,
+      "gameFlags": [],
+      "textureAtlas": { "rows": 1, "columns": 1 },
+      "constants": [
+        { "name": "colorTint", "literal": [1.0, 1.0, 1.0, 1.0] }
+      ],
+      "stateBits": [
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": false,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": true,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": true,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset2",
+          "polymodeLine": true,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        }
+      ],
+      "stateBitsEntry": [
+        0, 1, -1, -1, 1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, -1, -1,
+        -1, -1, -1, -1, -1, -1, -1, -1, 1, 1, 1, 1, 1, 1, -1, -1, 2, -1, -1
+      ],
+      "textures": [
+        {
+          "name": "colorMap",
+          "semantic": "colorMap",
+          "isMatureContent": false,
+          "image": "<color_map>",
+          "samplerState": { "filter": "aniso2x", "mipMap": "nearest", "clampU": false, "clampV": false, "clampW": false }
+        }
+      ]
+    },
+    "unlit_add": {
+      "description": "T4 additive unlit glow surface for optic dots, tritium sights, and emissive FX.",
+      "techniqueSet": "mc_unlit_add",
+      "worldTechniqueSet": "unlit_add",
+      "cameraRegion": "decal",
+      "sortKey": 59,
+      "stateFlags": 17,
+      "surfaceTypeBits": 0,
+      "gameFlags": [],
+      "textureAtlas": { "rows": 1, "columns": 1 },
+      "constants": [
+        { "name": "colorTint", "literal": [1.0, 1.0, 1.0, 1.0] }
+      ],
+      "stateBits": [
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "add",
+          "blendOpRgb": "add",
+          "colorWriteAlpha": true,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "one",
+          "dstBlendRgb": "one",
+          "polygonOffset": "offset0",
+          "polymodeLine": false,
+          "srcBlendAlpha": "zero",
+          "srcBlendRgb": "one"
+        },
+        {
+          "alphaTest": "disabled",
+          "blendOpAlpha": "disabled",
+          "blendOpRgb": "disabled",
+          "colorWriteAlpha": false,
+          "colorWriteRgb": true,
+          "cullFace": "back",
+          "depthTest": "less_equal",
+          "depthWrite": false,
+          "dstBlendAlpha": "zero",
+          "dstBlendRgb": "zero",
+          "polygonOffset": "offset2",
+          "polymodeLine": true,
+          "srcBlendAlpha": "one",
+          "srcBlendRgb": "one"
+        }
+      ],
+      "stateBitsEntry": [
+        -1, -1, -1, -1, 0, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+        0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1, -1,
+        -1, -1, -1, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, 0, -1, -1, 1, -1, -1
+      ],
+      "textures": [
+        {
+          "name": "colorMap",
+          "semantic": "colorMap",
+          "isMatureContent": false,
+          "image": "<color_map>",
+          "samplerState": { "filter": "linear", "mipMap": "disabled", "clampU": true, "clampV": true, "clampW": true }
+        }
+      ]
+    }
+  }
+}

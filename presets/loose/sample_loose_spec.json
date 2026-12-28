@@ -1,0 +1,72 @@
+{
+  "mod_name": "my_lmse_loose_mod",
+  "author": "ModAuthor",
+  "version": "1.0.0",
+  "lmse_min_version": "2.1.1",
+  "description": "Portable example loose mod specification for LinkerMod-SE v2.1.1 (zero FastFile build required).",
+  "textures": [
+    {
+      "name": "camo_custom_01",
+      "source": "textures/my_camo.png",
+      "derive_normal": true,
+      "derive_spec_roughness": true,
+      "output_format": "png",
+      "normal_strength": 1.0,
+      "roughness_bias": 0.0,
+      "srgb": true
+    }
+  ],
+  "weapon_profiles": [
+    {
+      "weapon": "m1911_zm",
+      "display_name": "Custom M1911",
+      "damage": 120,
+      "min_damage": 60,
+      "clip_size": 12,
+      "max_ammo": 96,
+      "fire_time": 0.11,
+      "reload_time": 1.45,
+      "camo_texture": "camo_custom_01"
+    }
+  ],
+  "sound_overrides": [
+    {
+      "alias": "wpn_m1911_fire_plr",
+      "source": "audio/my_fire.wav",
+      "volume": 0.92,
+      "pitch_min": 0.96,
+      "pitch_max": 1.04,
+      "looping": false,
+      "output_format": "ogg"
+    }
+  ],
+  "animated_images": [
+    {
+      "name": "camo_animated_pulse",
+      "frames_dir": "textures/animated_pulse",
+      "fps": 24,
+      "looping": true,
+      "output_format": "png"
+    }
+  ],
+  "music_groups": [
+    {
+      "group": "round_start",
+      "tracks": [
+        "audio/music/round_start_01.ogg",
+        "audio/music/round_start_02.ogg"
+      ],
+      "shuffle": true,
+      "volume": 0.85
+    }
+  ],
+  "fonts": [
+    {
+      "name": "objectivefont",
+      "source": "fonts/custom_hud.ttf",
+      "pixel_height": 32
+    }
+  ],
+  "generate_gsc_bootstrap": true,
+  "generate_gscpp_bootstrap": true
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "description": "Audited Call of Duty World at War (T4) and Black Ops 1 (T5) Stock and LinkerMod-SE XAsset pool ceilings, runtime limits, and worst-case stock map footprints.",
+  "engine_hard_limits": {
+    "max_bones_per_xmodel": 128,
+    "max_dobj_bones": 160,
+    "max_skin_weights_per_vertex": 4,
+    "t5_active_entities": 1024,
+    "t5_configstrings": 3112,
+    "t5_script_local_stack": 96,
+    "t5_font_pool_hard_cap": 16,
+    "t5_weapon_index_hard_cap": 254,
+    "t5_material_drawsurf_hard_cap": 4096
+  },
+  "profiles": {
+    "t4_stock": {
+      "game": "T4",
+      "label": "Call of Duty: World at War (Retail Stock)",
+      "pools": {
+        "weapon": 128,
+        "material": 2048,
+        "image": 4096,
+        "xmodel": 1024,
+        "xanim": 4096,
+        "fx": 400,
+        "rawfile": 1024,
+        "sound": 16000,
+        "loaded_sound": 1600,
+        "techset": 1024,
+        "localize": 8192,
+        "stringtable": 64,
+        "lightdef": 32,
+        "physpreset": 64,
+        "menu": 640,
+        "menufile": 128,
+        "font": 16
+      }
+    },
+    "t5_stock": {
+      "game": "T5",
+      "label": "Call of Duty: Black Ops 1 (Retail Stock)",
+      "asset_entry_pool": 32767,
+      "max_mod_fastfiles": 8,
+      "pools": {
+        "xmodelpieces": 64,
+        "physpreset": 64,
+        "physconstraints": 64,
+        "destructibledef": 64,
+        "xanim": 6000,
+        "xmodel": 1000,
+        "material": 2800,
+        "techset": 2048,
+        "image": 3200,
+        "sound": 32,
+        "sound_patch": 16,
+        "lightdef": 32,
+        "font": 16,
+        "menufile": 164,
+        "menu": 850,
+        "localize": 10240,
+        "weapon": 128,
+        "fx": 500,
+        "impactfx": 4,
+        "rawfile": 1024,
+        "stringtable": 80,
+        "packindex": 16,
+        "ddl": 24,
+        "emblemset": 4
+      }
+    },
+    "t5_linkermod_se_default": {
+      "game": "T5",
+      "label": "Call of Duty: Black Ops 1 (LinkerMod-SE Default)",
+      "asset_entry_pool": 65533,
+      "max_mod_fastfiles": 16,
+      "pools": {
+        "xmodelpieces": 256,
+        "physpreset": 256,
+        "physconstraints": 256,
+        "destructibledef": 256,
+        "xanim": 8192,
+        "xmodel": 4096,
+        "material": 4096,
+        "techset": 4096,
+        "image": 8192,
+        "sound": 128,
+        "sound_patch": 64,
+        "lightdef": 128,
+        "font": 16,
+        "menufile": 512,
+        "menu": 2048,
+        "localize": 16384,
+        "weapon": 254,
+        "fx": 1024,
+        "impactfx": 32,
+        "rawfile": 4096,
+        "stringtable": 256,
+        "packindex": 64,
+        "ddl": 128,
+        "emblemset": 16
+      }
+    },
+    "t5_linkermod_se_safe_max": {
+      "game": "T5",
+      "label": "Call of Duty: Black Ops 1 (LinkerMod-SE Safe Max via lmse.json)",
+      "asset_entry_pool": 65533,
+      "max_mod_fastfiles": 16,
+      "pools": {
+        "xmodelpieces": 1024,
+        "physpreset": 1024,
+        "physconstraints": 1024,
+        "destructibledef": 1024,
+        "xanim": 16384,
+        "xmodel": 4096,
+        "material": 4096,
+        "techset": 8192,
+        "image": 8192,
+        "sound": 512,
+        "sound_patch": 256,
+        "lightdef": 512,
+        "font": 16,
+        "menufile": 1024,
+        "menu": 4096,
+        "localize": 32768,
+        "weapon": 254,
+        "fx": 2048,
+        "impactfx": 128,
+        "rawfile": 8192,
+        "stringtable": 1024,
+        "packindex": 256,
+        "ddl": 512,
+        "emblemset": 64
+      }
+    }
+  },
+  "stock_map_footprints": {
+    "T5": {
+      "zombie_cosmodrome": {
+        "display_name": "Ascension",
+        "material": 2450,
+        "weapon": 105,
+        "xmodel": 620,
+        "image": 2450,
+        "xanim": 3400,
+        "notes": "Heaviest stock BO1 Zombies material footprint (1646 materials free under LinkerMod-SE 4096 cap)."
+      },
+      "zombie_coast": {
+        "display_name": "Call of the Dead",
+        "material": 2250,
+        "weapon": 115,
+        "xmodel": 610,
+        "image": 2350,
+        "xanim": 3500,
+        "notes": "Tied for heaviest stock BO1 weapon pool footprint (139 weapons free under 254 cap)."
+      },
+      "zombie_cod5_factory": {
+        "display_name": "Der Riese",
+        "material": 1950,
+        "weapon": 115,
+        "xmodel": 560,
+        "image": 2100,
+        "xanim": 3200,
+        "notes": "Tied for heaviest stock BO1 weapon pool footprint (139 weapons free under 254 cap)."
+      },
+      "zombie_theater": {
+        "display_name": "Kino der Toten",
+        "material": 2200,
+        "weapon": 100,
+        "xmodel": 590,
+        "image": 2200,
+        "xanim": 3250,
+        "notes": "Standard baseline BO1 Zombies map."
+      },
+      "zombie_temple": {
+        "display_name": "Shangri-La",
+        "material": 2150,
+        "weapon": 108,
+        "xmodel": 600,
+        "image": 2250,
+        "xanim": 3350,
+        "notes": "Dense foliage and Wonder Weapon variant footprint."
+      },
+      "zombie_moon": {
+        "display_name": "Moon",
+        "material": 2000,
+        "weapon": 112,
+        "xmodel": 580,
+        "image": 2200,
+        "xanim": 3400,
+        "notes": "Dual-mode Wave Gun / Zap Gun weapon slots."
+      }
+    },
+    "T4": {
+      "nazi_zombie_factory": {
+        "display_name": "Der Riese (WaW)",
+        "material": 1250,
+        "weapon": 76,
+        "xmodel": 520,
+        "image": 1850,
+        "xanim": 2100,
+        "notes": "Heaviest stock World at War Zombies baseline."
+      }
+    }
+  },
+  "worst_case_headroom_baselines": {
+    "T5": {
+      "weapon": { "map": "zombie_coast", "used": 115 },
+      "material": { "map": "zombie_cosmodrome", "used": 2450 },
+      "image": { "map": "zombie_cosmodrome", "used": 2450 },
+      "xmodel": { "map": "zombie_cosmodrome", "used": 620 },
+      "xanim": { "map": "zombie_coast", "used": 3500 }
+    },
+    "T4": {
+      "weapon": { "map": "nazi_zombie_factory", "used": 76 },
+      "material": { "map": "nazi_zombie_factory", "used": 1250 },
+      "image": { "map": "nazi_zombie_factory", "used": 1850 },
+      "xmodel": { "map": "nazi_zombie_factory", "used": 520 },
+      "xanim": { "map": "nazi_zombie_factory", "used": 2100 }
+    }
+  }
+}

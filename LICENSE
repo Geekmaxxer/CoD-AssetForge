@@ -1,0 +1,84 @@
+MIT License
+
+Copyright (c) 2026 CoD-AssetForge Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+ZERO SHIPPED GAME ASSETS NOTICE
+================================================================================
+
+CoD-AssetForge is an independent, clean-room modding toolchain. This repository
+and its official release packages ship ZERO copyrighted game assets, extracted
+FastFiles (.ff), IWD archives (.iwd), textures (.iwi), models, animations, or
+audio files from any Call of Duty title. All bundled test fixtures are 100%
+procedurally generated synthetic data. Call of Duty, World at War, and Black Ops
+are trademarks of Activision Publishing, Inc. CoD-AssetForge is not affiliated
+with or endorsed by Activision Publishing, Inc. or Treyarch.
+
+================================================================================
+THIRD-PARTY ATTRIBUTIONS
+================================================================================
+
+CoD-AssetForge interacts with or incorporates the following open-source projects
+and libraries under their respective licenses:
+
+1. OpenAssetTools (OAT)
+   - License: GNU General Public License v3.0 (GPL-3.0)
+   - URL: https://github.com/Laupetin/OpenAssetTools
+   - Usage: External CLI tools (Linker.exe, Unlinker.exe) are invoked out-of-process
+     by af-packer. The standalone native verifier executable (native/af_zone_verify)
+     optionally links OpenAssetTools static libraries from a user-supplied OAT source
+     checkout and is executed in an isolated child process.
+
+2. Three.js
+   - License: MIT License
+   - URL: https://github.com/mrdoob/three.js
+   - Usage: WebGL2 3D mesh, skeleton, skin-weight heatmap, and lighting preview
+     in apps/assetforge-studio.
+
+3. Tauri v2 (@tauri-apps/api, @tauri-apps/plugin-dialog, @tauri-apps/plugin-fs)
+   - License: MIT / Apache-2.0
+   - URL: https://tauri.app
+   - Usage: Desktop Studio native window shell and Rust IPC bridge.
+
+4. React, Vite, Vitest, TypeScript, and Lucide Icons
+   - License: MIT License / ISC License (Lucide)
+   - Usage: Desktop Studio user interface, build pipeline, and test suite.
+
+5. Rust Ecosystem Crates (see Cargo.toml / Cargo.lock for exact versions)
+   - serde, serde_json, thiserror, rayon, sha2, hex, flate2, crc32fast, zip,
+     png, image, clap, toml, walkdir, base64, tempfile, chrono, rand, log,
+     bytemuck (MIT / Apache-2.0 dual-licensed or MIT-licensed).
+
+6. Blender (Optional External Tool)
+   - License: GNU General Public License v3.0 (GPL-3.0)
+   - URL: https://www.blender.org
+   - Usage: Invoked out-of-process in headless mode for optional .fbx import
+     and skinned COLLAPSE decimation. Not bundled with CoD-AssetForge.
+
+7. FFmpeg / FFprobe (Optional External Tool)
+   - License: LGPL-2.1+ / GPL-2.0+ (depending on user build)
+   - URL: https://ffmpeg.org
+   - Usage: Invoked out-of-process for batch audio transcoding, resampling,
+     and EBU R128 loudness probing. Not bundled with CoD-AssetForge.
+
+8. SEModel / SEAnim Format Specifications
+   - Reference specifications originally published by DTZxPorter.
+   - Implemented cleanly from scratch in crates/af-formats.

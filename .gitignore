@@ -1,0 +1,20 @@
+# Build and cache outputs
+/build/
+/target/
+
+# Compiled CoD binary artifacts (never commit copyrighted/compiled game files)
+*.ff
+*.iwd
+*.iwi
+*.pak
+*.xpak
+
+# Python / OS / IDE noise
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
+assetforge.local.toml

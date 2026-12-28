@@ -1,0 +1,128 @@
+{
+  "generator": "generate_fixtures.py",
+  "version": "1.0.0",
+  "file_count": 24,
+  "total_bytes": 1033486,
+  "files": [
+    {
+      "path": "anims/synth_viewhands_pose.json",
+      "bytes": 214400,
+      "sha256": "e78fdce64a84aa561f9f9a7fd33d4b1b6011781bcef6d49f9f2efff66961425f"
+    },
+    {
+      "path": "anims/synth_weapon_reload.xanim_export",
+      "bytes": 23015,
+      "sha256": "d4614450a199da4f99e004a1da6ea119c33299e161e206e912e3746aaa848cca"
+    },
+    {
+      "path": "audio/synth_ambience.wav",
+      "bytes": 96044,
+      "sha256": "a18bfff314f4dee78adde22559f2379fbada7a0f74f24f8fb1838475c86d78ce"
+    },
+    {
+      "path": "audio/synth_fire.wav",
+      "bytes": 70604,
+      "sha256": "86e51a9a24270ec063188fcacc4f468f125a9007d2093c0107cad97f50112220"
+    },
+    {
+      "path": "gdt/synth_weapon.gdt",
+      "bytes": 1674,
+      "sha256": "026aef44c11a4f563bdc454533be11a6c0a07d78ee94a82c050eceb90cf8b5ba"
+    },
+    {
+      "path": "models/synth_humanoid_160bones.xmodel_export",
+      "bytes": 277953,
+      "sha256": "0ceb78bc5c622edd663513aaad2b2cee6c703281013379f81c417e65e8c7ddcb"
+    },
+    {
+      "path": "models/synth_prop.mtl",
+      "bytes": 559,
+      "sha256": "f6f6e31c56025f771178b68728f8f01189ae9aae48e9404caeb926b214d5c5fd"
+    },
+    {
+      "path": "models/synth_prop.obj",
+      "bytes": 2609,
+      "sha256": "9f9780003f1845be687cded4422d5668c023106e73695e3b86baa143b2cc4ba4"
+    },
+    {
+      "path": "models/synth_quadruped.xmodel_export",
+      "bytes": 107884,
+      "sha256": "9cf067825df64473b07486c42c120cfc2e4dd50e1e0333f76ff4f8137a609a19"
+    },
+    {
+      "path": "models/synth_weapon.xmodel_export",
+      "bytes": 48607,
+      "sha256": "2e1aca6952102f94cac24b32184dcee2bbc63c3bab948d8ee794440a17f4ff8f"
+    },
+    {
+      "path": "textures/atlas_mat_a.png",
+      "bytes": 1028,
+      "sha256": "026632f95f2361fe798fc811e1e3c7e67931b15a20fa48b06f6920c242745de4"
+    },
+    {
+      "path": "textures/atlas_mat_b.png",
+      "bytes": 1217,
+      "sha256": "39691e4b3dd8251f7800a4523a4e1e97749169e0c917faf21e1c94ff2f90005c"
+    },
+    {
+      "path": "textures/atlas_mat_c.png",
+      "bytes": 689,
+      "sha256": "0643599f7046e495b47e8b8de4a91afacf2578d7f76774698cc90809f074cfb7"
+    },
+    {
+      "path": "textures/camo_frame_0.png",
+      "bytes": 8600,
+      "sha256": "fdde90c15fc77a4875266ca236119b103b23bf5ec844c73fefd43911fe5c107d"
+    },
+    {
+      "path": "textures/camo_frame_1.png",
+      "bytes": 8901,
+      "sha256": "98c17fd44bce1085986d3ea2e22bfa6688e8cbea7cac2bbf633fa5baee8d582e"
+    },
+    {
+      "path": "textures/camo_frame_2.png",
+      "bytes": 8699,
+      "sha256": "45a6c7d1010a37c924852ea5a7ebc7c576a6c576a3adc8f6f95404236caa2fec"
+    },
+    {
+      "path": "textures/camo_frame_3.png",
+      "bytes": 8874,
+      "sha256": "5e461d4959f285d1dee23472f4708713f79c7fbb31574c34b925734540cec70d"
+    },
+    {
+      "path": "textures/synth_albedo.png",
+      "bytes": 94181,
+      "sha256": "207b8975ace22b06085c0d9c33eed7918f598b0680ec1ca5537774104eb12cd4"
+    },
+    {
+      "path": "textures/synth_ao.png",
+      "bytes": 4263,
+      "sha256": "b3c1b5162aec362826714f053bcdd9edc19121ddd36063c1191ccdaaa887ee88"
+    },
+    {
+      "path": "textures/synth_emissive.png",
+      "bytes": 10596,
+      "sha256": "1bbbb01616bd98399dcf2877a9da89777f8ab7444ae404bc64070b086b4e8f3a"
+    },
+    {
+      "path": "textures/synth_metallic.png",
+      "bytes": 376,
+      "sha256": "db197528ab31274c3e782ad8b72dc880c60f598c0763dc3889fce5c965a11cf0"
+    },
+    {
+      "path": "textures/synth_normal_dx.png",
+      "bytes": 6261,
+      "sha256": "7007faf7d44a6b1824076499d601dbba06e1f822a808c6c95195472851bc9d69"
+    },
+    {
+      "path": "textures/synth_normal_gl.png",
+      "bytes": 6291,
+      "sha256": "f9f8157b582609b904c868001d8e0c0b775a2b6f30b299256c81e2fcbc6c5de7"
+    },
+    {
+      "path": "textures/synth_roughness.png",
+      "bytes": 30161,
+      "sha256": "edcf66eb3c95f1380862f16faf452daf59464d142a752ad0782c1945c33141de"
+    }
+  ]
+}

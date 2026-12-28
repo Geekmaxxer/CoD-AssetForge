@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/af-core",
+    "crates/af-formats",
+    "crates/af-rig",
+    "crates/af-materials",
+    "crates/af-audio-weapons",
+    "crates/af-packer",
+    "crates/af-cli",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+authors = ["CoD-AssetForge Contributors"]
+repository = "https://github.com/Geekmaxxer/CoD-AssetForge"
+
+[workspace.dependencies]
+af-core = { path = "crates/af-core" }
+af-formats = { path = "crates/af-formats" }
+af-rig = { path = "crates/af-rig" }
+af-materials = { path = "crates/af-materials" }
+af-audio-weapons = { path = "crates/af-audio-weapons" }
+af-packer = { path = "crates/af-packer" }
+
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+rayon = "1.10"
+sha2 = "0.10"
+hex = "0.4"
+flate2 = "1.1"
+crc32fast = "1.5"
+zip = { version = "2.6", default-features = false, features = ["deflate"] }
+png = "0.17"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "tga", "bmp", "tiff"] }
+clap = { version = "4.5", features = ["derive"] }
+toml = "0.8"
+walkdir = "2.5"
+base64 = "0.22"
+tempfile = "3.15"
+chrono = { version = "0.4", features = ["serde"] }
+rand = "0.9"
+log = "0.4"
+bytemuck = { version = "1.18", features = ["derive"] }

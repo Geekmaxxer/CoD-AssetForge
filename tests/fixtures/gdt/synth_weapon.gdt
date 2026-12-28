@@ -1,0 +1,71 @@
+{
+	"version" ( "version.gdf" )
+	{
+		"game" "T5"
+		"version" "1"
+	}
+	"synth_albedo" ( "image.gdf" )
+	{
+		"baseImage" "../textures/synth_albedo.png"
+		"compressionMethod" "compressed high color"
+		"semantic" "diffuseMap"
+		"type" "image"
+	}
+	"synth_normal" ( "image.gdf" )
+	{
+		"baseImage" "../textures/synth_normal_dx.png"
+		"compressionMethod" "compressed"
+		"semantic" "normalMap"
+		"type" "image"
+	}
+	"synth_spec" ( "image.gdf" )
+	{
+		"baseImage" "../textures/synth_roughness.png"
+		"compressionMethod" "compressed high color"
+		"semantic" "specularMap"
+		"type" "image"
+	}
+	"synth_emissive" ( "image.gdf" )
+	{
+		"baseImage" "../textures/synth_emissive.png"
+		"compressionMethod" "compressed high color"
+		"semantic" "diffuseMap"
+		"type" "image"
+	}
+	"mtl_synth_body" ( "material.gdf" )
+	{
+		"colorMap" "synth_albedo"
+		"materialType" "model phong"
+		"normalMap" "synth_normal"
+		"specColorMap" "synth_spec"
+		"surfaceType" "metal"
+		"template" "material.template"
+	}
+	"mtl_synth_optic" ( "material.gdf" )
+	{
+		"colorMap" "$white"
+		"detailMap" "synth_emissive"
+		"materialType" "model unlit"
+		"surfaceType" "glass"
+		"template" "material.template"
+	}
+	"synth_rifle_zm" ( "bulletweapon.gdf" )
+	{
+		"adsFireAnim" "synth_weapon_reload"
+		"clipSize" "30"
+		"damage" "125"
+		"displayName" "WEAPON_SYNTH_RIFLE"
+		"fireAnim" "synth_weapon_reload"
+		"fireSound" "wpn_synth_rifle_fire_plr"
+		"fireTime" "0.095"
+		"gunModel" "synth_weapon"
+		"handModel" "viewhands_usmc"
+		"hideTags" "tag_clip1\r\ntag_sights_off"
+		"idleAnim" "synth_weapon_reload"
+		"maxAmmo" "240"
+		"reloadAnim" "synth_weapon_reload"
+		"reloadTime" "1.8"
+		"startAmmo" "150"
+		"worldModel" "synth_weapon"
+	}
+}
